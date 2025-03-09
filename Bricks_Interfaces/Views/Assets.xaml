@@ -58,7 +58,7 @@
                     <Button x:Name="btn_obstacle" Content="Ajouter obstacle" 
                             Command="{Binding AddObstacle}" Style="{StaticResource StyledButton}" />
 
-                    <Button x:Name="btn_ennemie" Content="Ajouter ennemie" 
+                    <Button x:Name="btn_ennemie" Content="Ajouter ennemi" 
                             Command="{Binding AddEnnemy}" Style="{StaticResource StyledButton}" />
 
                     <Button x:Name="btn_zone" Content="Ajouter ligne d'arrivée" 

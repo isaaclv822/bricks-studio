@@ -29,7 +29,7 @@
                                 </Button.ToolTip>
                             </Button>
 
-                            <ComboBox Width="30" FontSize="12" Height="auto"
+                            <ComboBox Width="40" FontSize="15" Height="auto"
                                  SelectedItem="{Binding Parameter_value}"
                                  ItemsSource="{Binding Available_parameter_values}" 
                                  Visibility="{Binding Show_list}">
